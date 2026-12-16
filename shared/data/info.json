@@ -1,0 +1,193 @@
+{
+  "longitude": 74.3179487,
+  "input_id": "539bb479-00ab-49a4-a9b9-233f59e27e52",
+  "link": "https://www.google.com/maps/place/Khawaja+Law+Chambers/data=!4m7!3m6!1s0x391904ab5fa5d417:0x9454c96796f79cb1!8m2!3d31.5575842!4d74.3179487!16s%2Fg%2F11bztr955f!19sChIJF9SlX6sEGTkRsZz3lmfJVJQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "10688389262408654001",
+  "title": "Khawaja Law Chambers",
+  "categories": [
+    "Tax attorney"
+  ],
+  "category": "Tax attorney",
+  "address": "Mehta street, 16e Temple Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–8 PM"
+    ],
+    "Monday": [
+      "9 AM–8 PM"
+    ],
+    "Saturday": [
+      "9 AM–8 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–8 PM"
+    ],
+    "Tuesday": [
+      "9 AM–8 PM"
+    ],
+    "Wednesday": [
+      "9 AM–8 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 42 36361182",
+  "plus_code": "H859+25 Lahore, Pakistan",
+  "review_count": 10,
+  "review_rating": 4.9,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 9
+  },
+  "latitude": 31.557584199999997,
+  "longtitude": 74.3179487,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUyOHJH-x84dlNk7EQOuwS6p4QvI9FqaglwZwzP4wLXBiKq0d2DLnZxgbZeelvXZpr1RMW2sJVWex3ZrdxbLlfkV0LtuoCs2IUbAardphIH-gXcl7faVeUB_SWNB6kRekpjyGFhw=w408-h306-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x391904ab5fa5d417:0x9454c96796f79cb1",
+  "street_view_url": "",
+  "place_id": "ChIJF9SlX6sEGTkRsZz3lmfJVJQ",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "118082392519470368338",
+    "name": "Khawaja Law Chambers (Owner)",
+    "link": "https://www.google.com/maps/contrib/118082392519470368338"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "Mehta street, 16e Temple Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Naila Asghar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUpHMb5tMtgRwC-gcGiPfcVINY9VFjkSrukp5tH2IlC_DjUPp5Sxw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent services\nLearned and responsible staff .",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQwbUtfQjRBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113416808719509077262/reviews?hl=en-US",
+      "posted_at_unix_micros": 1571664088589084,
+      "updated_at_unix_micros": 1571664218139444,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent services\nLearned and responsible staff .",
+      "text_translated": "",
+      "published_at": "2019-10-21T13:21:28.589084Z"
+    },
+    {
+      "Name": "A Ghufar (AG Haider)",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVuS-Q6EfQEi8TLNvR7f5rVsTKOPhbw3Y2V7joj4vU8FXuOVyaUvg=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "Law services",
+      "Images": null,
+      "When": "9 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNBX3ZLTGZBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/118213035328642990279/reviews?hl=en-US",
+      "posted_at_unix_micros": 1488371089854000,
+      "updated_at_unix_micros": 1488371100551000,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Law services",
+      "text_translated": "",
+      "published_at": "2017-03-01T12:24:49.854Z"
+    },
+    {
+      "Name": "Usman Sajid",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXpGNrjvbju_X8YWo9Frpfk9oMRTs3vPdiS8RwDzdgi86KbpgMP=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Highly recommend Kh Mehmood Ayyaz",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwbU1uN01nEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106209215174792405250/reviews?hl=en-US",
+      "posted_at_unix_micros": 1571655539007338,
+      "updated_at_unix_micros": 1571655539007338,
+      "language": "ar",
+      "translated_lang": "",
+      "text_original": "Highly recommend Kh Mehmood Ayyaz",
+      "text_translated": "",
+      "reply_text_original": "Thank you Usman Sajid for your kind appreciation.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1571657768000000,
+      "reply_updated_at_unix_micros": 1571657768000000,
+      "published_at": "2019-10-21T10:58:59.007338Z"
+    },
+    {
+      "Name": "Muhammad Ali Qureshi",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWrj6k4M-crOPb8b_766hdGtKWS8LiuXmo2VilTbBTp-XbADQgA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURNbXJuczNBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108759651958014725058/reviews?hl=en-US",
+      "posted_at_unix_micros": 1577398302258856,
+      "updated_at_unix_micros": 1577398302258856,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "reply_text_original": "Thank you  sir",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1727696376000000,
+      "reply_updated_at_unix_micros": 1727696376000000,
+      "published_at": "2019-12-26T22:11:42.258856Z"
+    },
+    {
+      "Name": "Iqra Idrees",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUCSIdmKMbey4IHXq3TEevfVQ7E6PBgCHEuqNEPN5kZxu2RQhY=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwLUp1a0xBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110254546759739023783/reviews?hl=en-US",
+      "posted_at_unix_micros": 1571756724120869,
+      "updated_at_unix_micros": 1571756724120869,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2019-10-22T15:05:24.120869Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
